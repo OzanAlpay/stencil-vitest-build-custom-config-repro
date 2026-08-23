@@ -1,0 +1,26 @@
+{
+  "name": "stenciljs-customconfig-reproduction",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.cjs.js",
+  "collection": "dist/collection/collection-manifest.json",
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build:config": "node scripts/generate-config.mjs",
+    "build": "npm run build:config && stencil build --prod",
+    "test": "stencil-test"
+  },
+  "dependencies": {
+    "@stencil/core": "4.43.5"
+  },
+  "devDependencies": {
+    "@stencil/vitest": "1.14.0",
+    "@types/node": "^20.19.0",
+    "typescript": "~5.8.3",
+    "vitest": "4.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
